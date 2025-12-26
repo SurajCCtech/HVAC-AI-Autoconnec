@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+	<AddIn Type="Command">
+		<Text>HVAC AI Auto-Connect</Text>
+		<Description>Automatically connects supply/return diffusers to VAV units</Description>
+		<Assembly>HVACAutoConnect.dll</Assembly>
+		<FullClassName>HVACAutoConnect.AutoConnectCommand</FullClassName>
+		<ClientId>A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D</ClientId>
+		<VendorId>SimulationHub</VendorId>
+		<VendorDescription>CCTECH</VendorDescription>
+	</AddIn>
+</RevitAddIns>
